@@ -1,5 +1,8 @@
 # Sentinel Core – AI Security Framework
 
+## Delpoyed Website
+https://sentinel-core-ai-security-framework.onrender.com
+
 ## Overview
 Sentinel Core is a Flask-based AI security system that detects malicious inputs such as prompt injection, data exfiltration, and jailbreak attempts from text and files.
 
@@ -32,3 +35,5 @@ python app.py
 3. Open browser:
 
 http://localhost:5000
+
+
